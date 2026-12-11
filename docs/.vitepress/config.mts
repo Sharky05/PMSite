@@ -9,8 +9,11 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Rulebook', link: '/rulebook' },
-      { text: 'Statblocks', link: '/statblocks' },
+      { text: 'How to Play', link: '/howtoplay' },
+      { text: 'Creating Your Character', link: '/characters' },
+      { text: 'Skill Forge', link: '/skillforge' },
+      { text: 'Compendium', link: '/compendium' },
+      { text: 'Roster', link: '/roster' },
       { text: 'Passives', link: '/passives' }
     ],
   }
