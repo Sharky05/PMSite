@@ -87,6 +87,8 @@ Light is your core stamina resource in the game. You need Light to use most of y
 You gain Light at the start of a round, but the amount you gain depends on your Emotion Level.
 For example, at EL0 you will only gain 1 Light per round, but at EL4 you will gain 3 per round.
 
+You also gain Light when you kill or stagger your target. If you kill and stagger them both on the same attack, you will gain 2 Light.
+
 You should ideally have a 0 cost skill that gives you 1 Light on use, and you should use this to keep your Light level high if you do not think you will level up EL this round.
 
 # Light Refraction
