@@ -1,7 +1,7 @@
 # Status Effect Lookup (Alphabetical)
 
 - Bind: A negative modifier on your speed roll at the start of the round.
-- Bleed: Each time you use an offensive skill, first take damage equal to Bleed, then halve Bleed on self (rounding down).
+- Bleed: Each time you use an offensive skill, first take damage equal to Bleed, then halve Bleed on self (rounding down). This is ON USE, so you take damage and can die before the clash or attack even begins.
 - Burn: At the end of the round, take damage equal to Burn, then halve Burn on self (rounding down).
 - Charge: Beneficial status. Does nothing on its own.
 - Disarm: A negative modifier on all defensive rolls (including Counters).
@@ -16,6 +16,9 @@
 - Sinking: At the end of the round, take sanity damage equal to Sinking, then halve Sinking on self (rounding down).
 - Strength: A positive modifier on all offensive rolls (NOT Counters).
 - Tremor: At the end of the round, take stagger damage equal to Tremor, then halve Tremor on self (rounding down).
+
+# Light Gain On Kill
+When you kill OR stagger any target, you gain 1 Light. Killing AND staggering them will grant you 2 Light.
 
 # Roll Questions
 ## Tie?
