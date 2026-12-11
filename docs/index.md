@@ -7,13 +7,22 @@ hero:
   text: "Documentation for my Project Moon inspired RPGs."
   actions:
     - theme: brand
-      text: Core Rulebook
-      link: /rulebook
+      text: How to Play
+      link: /howtoplay
     - theme: brand
-      text: Statblocks
-      link: /statblocks
+      text: Creating Your Character
+      link: /characters
     - theme: brand
-      text: Passives
+      text: The Skill Forge
+      link: /skillforge
+    - theme: brand
+      text: The Reference Compendium
+      link: /compendium
+    - theme: brand
+      text: Character and Faction Rosters
+      link: /roster
+    - theme: brand
+      text: Passives Lookup
       link: /passives
 
 ---
