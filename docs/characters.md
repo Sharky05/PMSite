@@ -86,29 +86,3 @@ Once thresholds are reached, see the table below.
 |Gloom||Each attack deals 5 Sanity damage.|Each attack deals 10 Sanity damage. Lose 10 Sanity every round.|
 |Pride||Critical hits deal 50% extra FINAL damage.|Critical hits deal 100% extra FINAL damage. Gain a permanent 2 Fragile.|
 |Envy||At the start of the round, gain 2 positive statuses of an enemy on the field.|At the start of the round, copy all positive statuses of an enemy on the field. Copy their negative statuses twice.|
-
-# Light Refraction
-Light Refraction is an ability related to Light usage. By giving in to one’s emotions very briefly, one can gain immense power in return for Sanity.
-- For 10 SP, you may immediately restore 1 Light
-- For 2 SP, you may immediately heal 2 HP, 2 SP, or 1 SR
-- For 20 SP, you may permanently gain 1 Strength or Endurance
-
-Beware, Light Refraction can only be used before the first panic state of the battle.
-After reaching 0 Sanity for the first time, you cannot use Light Refraction in that fight anymore.
-You can use this right before you die or get staggered to sacrifice Sanity and survive a blow that would otherwise kill you. Beware, some enemies can also refract Light.
-
-# Mang
-
-Mang is an ability related to Shin and Sin Affinities, wherein you gain uses of Mang equal to the amount of total Sin Resources you have acquired in battle.
-The ability to use this is unlocked at maximum Light Attunement.
-- At 0~7 Sin Resources, 1 Mang.
-- At 8~14 Sin Resources, 2 Mang.
-- At 15+ Sin Resources, 3 Mang.
-
-Mang can be spent when rolling in a clash or when you are hit by an attack.
-1 Mang can be spent to activate any of the following:
-- +2 to Clash rolls this clash;
-- +6 to the Damage roll;
-- +2 Protection when about to be hit;
-
-Mang is recharged back to full at the start of every round.
