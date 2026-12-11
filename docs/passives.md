@@ -76,11 +76,13 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 - (-2) Razor Strike: On hit with a Slash attack, apply 1 Bleed.
 - (-1) Electric Shock [BoI]: When rolling max on all dice on hit or in a clash, apply 2 Paralysis to the target next round, up to twice per round.
 
-## Ammo
+## Ammo & Range
 
-- (-1) Ranged I: Start with 3 Ammo. Ammo only replenishes after resting.
-- (-2) Ranged II: Start with 7 Ammo. Ammo only replenishes after resting.
-- (-4) Ranged III: Start with 15 Ammo. Ammo only replenishes after resting.
+- (-1) Ammo I: Start with 3 Ammo. Ammo only replenishes after resting.
+- (-2) Ammo II: Start with 7 Ammo. Ammo only replenishes after resting.
+- (-4) Ammo III: Start with 15 Ammo. Ammo only replenishes after resting.
+- (-1) Ranged: Can use both Melee and Ranged Attacks.
+- (0) Ranged Only: Can only use Ranged Attacks.
 
 ## Miscellaneous
 
