@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const emojiList = {
-  Burn: '<img src="/images/Burn.png"/>',
+  Burn: '<img src="../images/Burn.png"/>',
 }
 
 function customEmojiPlugin(md) {
