@@ -95,16 +95,24 @@ Once thresholds are reached, see the table below.
 - Speed: +
 - Base Tradeoff Points: 
 
+
+
 - :slash: Slash Resistance: Normal (1x)
 - :pierce: Pierce Resistance: Weak (1.5x)
 - :blunt: Blunt Resistance: Endured (0.75x)
+
+
 
 - Emotion Level: 0
 - :light: Light: 3/3
 - Speed Slots: 
 
+
+
 # Passives
 - 
+
+
 
 # Skill :light: 0
 - :tremor: 0
