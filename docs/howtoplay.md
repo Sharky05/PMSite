@@ -27,18 +27,18 @@ Note: Making an Unopposed Attack with a defensive skill will trigger [On Use] an
 ### Types of Skills
 There are offensive skills and defensive skills.
 Offensive skills come in the following types:
-- Slash
-- Pierce
-- Blunt
+- :slash: Slash
+- :pierce: Pierce
+- :blunt: Blunt
 
 
 The actual type of attack only matters in the context of adding modifiers if the type matches, and changing damage based on resistances.
 Defensive skills do matter in how they operate:
 
 
-- A Counter skill is the simplest. You let your opponent hit you first with an unopposed attack. Then you make an unopposed attack against them. Counter skills are made just like regular attacks. However, you may only attack with a Counter skill if you were attacked and clashed with. You cannot make a normal unopposed attack with this.
-- A Guard skill, on win, will win the clash as normal and deal Stagger damage to the enemy equal to its Stagger value. It does not deal normal damage. On a tie, neither side does damage to the other. [On Use] and other such effects still trigger, but no [On Hit] or [On Clash Win/Lose] effects. On a loss, the incoming final damage and stagger damage are both reduced by your roll value.
-- An Evade skill is all-or-nothing. On a win, you count as having won and evaded the attack in its entirety. [On Use] effects and other such effects still apply. You will also heal your own Stagger Resist by your own skill’s Stagger value. However, if you lose, you take the full brunt of the attack. If you tie, you will still evade, but won’t heal Stagger.
+- A :counter: Counter skill is the simplest. You let your opponent hit you first with an unopposed attack. Then you make an unopposed attack against them. Counter skills are made just like regular attacks. However, you may only attack with a Counter skill if you were attacked and clashed with. You cannot make a normal unopposed attack with this.
+- A :guard: Guard skill, on win, will win the clash as normal and deal Stagger damage to the enemy equal to its Stagger value. It does not deal normal damage. On a tie, neither side does damage to the other. [On Use] and other such effects still trigger, but no [On Hit] or [On Clash Win/Lose] effects. On a loss, the incoming final damage and stagger damage are both reduced by your roll value.
+- An :evade: Evade skill is all-or-nothing. On a win, you count as having won and evaded the attack in its entirety. [On Use] effects and other such effects still apply. You will also heal your own Stagger Resist by your own skill’s Stagger value. However, if you lose, you take the full brunt of the attack. If you tie, you will still evade, but won’t heal Stagger.
 
 Defense skills never reroll the damage reroll. Their clash roll is final. This is what sets them apart from offensive skills.
 
@@ -59,7 +59,7 @@ Emotion Level is a mechanic that ramps up your power and the power of other char
 Higher Emotion Levels increase how much Light you regenerate and how much you can hold, how many Speed Slots you have, and even unlock the use of E.G.O.
 Additionally, every time you increase your EL at the start of a round, you fully regenerate all your Light to max.
 
-|Emotion Level|Coins For Next Level|Max Light|Light Gain|Misc|
+|Emotion Level|Coins For Next Level|Max :light: Light|:light: Light Gain|Misc|
 |:---:|:---:|:---:|:---:|:---|
 |0|3|3|1||
 |1|3|4|1||
@@ -85,7 +85,7 @@ Instead, you just jump to EL1 and the 3 leftover coins are discarded.
 
 # Light
 
-Light is your core stamina resource in the game. You need Light to use most of your abilities. You can have skills that cost 0 Light if you run out, and you can have skills that give you back more Light, but these tend to be weak in terms of dealing damage or winning clashes.
+:light: Light is your core stamina resource in the game. You need Light to use most of your abilities. You can have skills that cost 0 Light if you run out, and you can have skills that give you back more Light, but these tend to be weak in terms of dealing damage or winning clashes.
 You gain Light at the start of a round, but the amount you gain depends on your Emotion Level.
 For example, at EL0 you will only gain 1 Light per round, but at EL4 you will gain 3 per round.
 
