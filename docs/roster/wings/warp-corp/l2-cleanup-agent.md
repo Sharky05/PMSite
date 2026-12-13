@@ -1,4 +1,4 @@
-# Name
+# L2 Cleanup Agent
 - Level: 23
 - Health: 86/86
 - Stagger: 43/43
