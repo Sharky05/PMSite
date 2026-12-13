@@ -13,7 +13,7 @@
   --vp-c-warning-soft: var(--vp-c-bg-soft);
 }
 
-.vp-doc img.custom-emoji {
+.img.custom-emoji {
   display: inline-block;
   width: 1.2em;
   height: 1.2em;
