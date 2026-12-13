@@ -1,8 +1,34 @@
 import { defineConfig } from 'vitepress'
 
+const emojiList = {
+  Burn: '🔥',
+}
+
+function customEmojiPlugin(md) {
+  md.core.ruler.after('inline', 'emoji_shortcodes', (state) => {
+    for (const blockToken of state.tokens) {
+      if (blockToken.type !== 'inline' || !blockToken.children) continue
+
+      for (const token of blockToken.children) {
+        if (token.type !== 'text') continue
+
+      token.content = token.content.replace(
+        /:([A-Za-z0-9_]+):/g,
+        (match, key) => emojiList[key] ?? match
+        )
+      }
+    }
+  })
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "PM RPG Docs",
+  markdown: {
+    config(md) {
+      md.use(customEmojiPlugin)
+    },
+  },
   description: "Documentation for my Project Moon inspired RPGs.",
   base: '/PMSite/',
   themeConfig: {
