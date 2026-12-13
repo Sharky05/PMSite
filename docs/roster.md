@@ -4,6 +4,8 @@ Many factions dot the map of the City, all neatly categorized even when the real
 ## The Wings of the City
 The 26 singularity-powered megacorporations of the City:
 
+### WARP Corp.
+- [L2 Cleanup Agent](/roster/wings/warp-corp/l2-cleanup-agent)
 
 
 ## Fixer Associations
