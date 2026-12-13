@@ -1,4 +1,4 @@
-.img.custom-emoji {
+.vp-doc img.custom-emoji {
   display: inline-block;
   width: 1.2em;
   height: 1.2em;
@@ -8,8 +8,7 @@
 }
 
 .dark {
-  --vp-c-bg: #ffffff;
-/*  --vp-c-bg: #12151c;*/
+  --vp-c-bg: #12151c;
   --vp-c-bg-alt: #161618;
   --vp-c-bg-elv: #2c3c4d;
   --vp-c-bg-soft: #1a1c22;
