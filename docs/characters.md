@@ -88,36 +88,37 @@ Once thresholds are reached, see the table below.
 
 # Character Sheet
 # Name
-Level: 
-Health: 
-Stagger: 
-Sanity: 
-Speed: +
-Base Tradeoff Points: 
+- Level:
+- Health:
+- Stagger:
+- Sanity:
+- Speed: +
+- Base Tradeoff Points: 
 
-:slash: Slash Resistance: Normal (1x)
-:pierce: Pierce Resistance: Weak (1.5x)
-:blunt: Blunt Resistance: Endured (0.75x)
+- :slash: Slash Resistance: Normal (1x)
+- :pierce: Pierce Resistance: Weak (1.5x)
+- :blunt: Blunt Resistance: Endured (0.75x)
 
-Emotion Level: 0
-:light: Light: 3/3
-Speed Slots: 
+- Emotion Level: 0
+- :light: Light: 3/3
+- Speed Slots: 
 
 # Passives
--
+- 
 
 # Skill :light: 0
-:tremor: 0
-(0) T0: 
+- :tremor: 0
+- (0) T0: 
 
 # Skill :light: 0
-:tremor: 0
-(0) T0: 
+- :tremor: 0
+- (0) T0: 
 
 # Skill :light: 0
-:tremor: 0
-(0) T0: 
+- :tremor: 0
+- (0) T0: 
 
 # Skill :light: 0
-:tremor: 0
-(0) T0:
+- :tremor: 0
+- (0) T0: 
+
