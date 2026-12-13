@@ -30,7 +30,7 @@ export default defineConfig({
     },
   },
   description: "Documentation for my Project Moon inspired RPGs.",
-  base: '/PMSite/',
+  base: '/PMSite',
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
