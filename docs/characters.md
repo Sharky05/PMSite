@@ -7,7 +7,6 @@ The stats below are:
 - Sanity (SP):  Represents a character's mental health and stress levels. Low sanity levels lead to worse performance in battle and panic. When SP is below 50%, all rolls receive a -1. Passives can make this debuff stronger or weaker. When a character starts with 0 SP at the start of the round, the character enters a [PANICKED] state for the rest of that round. They cannot act while panicked, but their resistances stay as normal. Afterward, their SP is reset back to max.
 - Speed:  The character’s speed is a value added to their d100 speed roll to determine their speed slot initiative.
 - Universal Points (UP):  These are points that can be added to any one of your skills, or used to increase your stats, or buy Passives. You can also gain these by reducing your stats instead of upgrading them.
-- Light Attunement:  This determines which light-based magical abilities the character can access. Most NPCs have this set to 1.
 - Skill Slots:  This determines how many unique skills your character has access to in battle.
 
 ## Levels
@@ -86,3 +85,39 @@ Once thresholds are reached, see the table below.
 |Gloom||Each attack deals 5 Sanity damage.|Each attack deals 10 Sanity damage. Lose 10 Sanity every round.|
 |Pride||Critical hits deal 50% extra FINAL damage.|Critical hits deal 100% extra FINAL damage. Gain a permanent 2 Fragile.|
 |Envy||At the start of the round, gain 2 positive statuses of an enemy on the field.|At the start of the round, copy all positive statuses of an enemy on the field. Copy their negative statuses twice.|
+
+# Character Sheet
+# Name
+Level: 
+Health: 
+Stagger: 
+Sanity: 
+Speed: +
+Base Tradeoff Points: 
+
+:slash: Slash Resistance: Normal (1x)
+:pierce: Pierce Resistance: Weak (1.5x)
+:blunt: Blunt Resistance: Endured (0.75x)
+
+Emotion Level: 0
+:light: Light: 3/3
+Speed Slots: 
+
+# Passives
+-
+
+# Skill :light: 0
+:tremor: 0
+(0) T0: 
+
+# Skill :light: 0
+:tremor: 0
+(0) T0: 
+
+# Skill :light: 0
+:tremor: 0
+(0) T0: 
+
+# Skill :light: 0
+:tremor: 0
+(0) T0:
