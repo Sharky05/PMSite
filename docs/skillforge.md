@@ -9,7 +9,7 @@ Creating skills is a four step process:
 
 # Light Cost
 
-::: warning Light Cost
+::: warning :light: Light Cost
 
 [0] : 2 Base Points\
 [1] : 6 Base Points\
@@ -47,17 +47,17 @@ There are broadly two categories of skills: offensive skills (these are affected
 ## Offensive Skills
 
 In the City, there are three types of offensive skills you can choose from:
-- Slash
-- Pierce
-- Blunt
+- :slash: Slash
+- :pierce: Pierce
+- :blunt: Blunt
 
 These are mostly cosmetic and only interact with the damage resistance system, plus some passives.
 
 ## Defensive Skills
 
-- A Counter skill is the simplest. You let your opponent hit you first with an unopposed attack. Then you make an unopposed attack against them. Counter skills are made just like regular attacks. However, you may only attack with a Counter skill if you were attacked and clashed with. You cannot make a normal unopposed attack with this.
-- A Guard skill, on win, will win the clash as normal and deal Stagger damage to the enemy equal to its Stagger value. It does not deal normal damage. On a tie, neither side does damage to the other. [On Use] and other such effects still trigger, but no [On Hit] or [On Clash Win/Lose] effects. On a loss, the incoming final damage and stagger damage are both reduced by your roll value.
-- An Evade skill is all-or-nothing. On a win, you count as having won and evaded the attack in its entirety. [On Use] effects and other such effects still apply. You will also heal your own Stagger Resist by your own skill’s Stagger value. However, if you lose, you take the full brunt of the attack. If you tie, you will still evade, but won’t heal Stagger.
+- A :counter: Counter skill is the simplest. You let your opponent hit you first with an unopposed attack. Then you make an unopposed attack against them. Counter skills are made just like regular attacks. However, you may only attack with a Counter skill if you were attacked and clashed with. You cannot make a normal unopposed attack with this.
+- A :guard: Guard skill, on win, will win the clash as normal and deal Stagger damage to the enemy equal to its Stagger value. It does not deal normal damage. On a tie, neither side does damage to the other. [On Use] and other such effects still trigger, but no [On Hit] or [On Clash Win/Lose] effects. On a loss, the incoming final damage and stagger damage are both reduced by your roll value.
+- An :evade: Evade skill is all-or-nothing. On a win, you count as having won and evaded the attack in its entirety. [On Use] effects and other such effects still apply. You will also heal your own Stagger Resist by your own skill’s Stagger value. However, if you lose, you take the full brunt of the attack. If you tie, you will still evade, but won’t heal Stagger.
 
 Defense skills never reroll the damage reroll. Their clash roll is final. This is what sets them apart from offensive skills.
 
@@ -71,13 +71,13 @@ The following status effects can be gained/applied immediately by default, or at
 
 |Name|Icon|Description|
 |:----:|:----:|:----|
-|Burn||At the end of the round, take damage equal to Burn, then halve Burn on self (rounding down). You can buy 3 Burn per point (capped at 4 points, 12 Burn).|
-|Bleed||Each time you use an offensive skill, first take damage equal to Bleed, then halve Bleed on self (rounding down). You can buy 2 Bleed per point (capped at 4 points, 8 Bleed).|
-|Tremor||At the end of the round, take stagger damage equal to Tremor, then halve Tremor on self (rounding down). You can buy 1 Tremor per point (capped at 4 points, 4 Tremor).|
-|Rupture||When hit by an offensive skill, take bonus damage equal to Rupture, then halve Rupture on self (rounding down). You can buy 2 Rupture per point (capped at 4 points, 8 Rupture).|
-|Sinking||At the end of the round, take sanity damage equal to Sinking, then halve Sinking on self (rounding down). You can buy 5 Sinking per point (capped at 4 points, 20 Sinking).|
-|Poise||Beneficial status. When rolling max value on all dice during the damage roll, consume all Poise on self and add it as damage. If not, consume only half. You can buy 3 Poise per point (capped at 4 points, 12 Poise).|
-|Charge||Beneficial status. Does nothing on its own, instead acting as a 'stored up' status. NOTE: When gaining Charge, gain 50% more, rounded down. This means if you bought two points worth of Charge gain, you actually gain three. You can buy 2 Charge per point (capped at 6 points, 12 Charge).|
+|Burn|:burn:|At the end of the round, take damage equal to Burn, then halve Burn on self (rounding down). You can buy 3 Burn per point (capped at 4 points, 12 Burn).|
+|Bleed|:bleed:|Each time you use an offensive skill, first take damage equal to Bleed, then halve Bleed on self (rounding down). You can buy 2 Bleed per point (capped at 4 points, 8 Bleed).|
+|Tremor|:tremor:|At the end of the round, take stagger damage equal to Tremor, then halve Tremor on self (rounding down). You can buy 1 Tremor per point (capped at 4 points, 4 Tremor).|
+|Rupture|:rupture:|When hit by an offensive skill, take bonus damage equal to Rupture, then halve Rupture on self (rounding down). You can buy 2 Rupture per point (capped at 4 points, 8 Rupture).|
+|Sinking|:sinking:|At the end of the round, take sanity damage equal to Sinking, then halve Sinking on self (rounding down). You can buy 5 Sinking per point (capped at 4 points, 20 Sinking).|
+|Poise|:poise:|Beneficial status. When rolling max value on all dice during the damage roll, consume all Poise on self and add it as damage. If not, consume only half. You can buy 3 Poise per point (capped at 4 points, 12 Poise).|
+|Charge|:charge:|Beneficial status. Does nothing on its own, instead acting as a 'stored up' status. NOTE: When gaining Charge, gain 50% more, rounded down. This means if you bought two points worth of Charge gain, you actually gain three. You can buy 2 Charge per point (capped at 6 points, 12 Charge).|
 
 ## Standard Status
 
@@ -87,14 +87,14 @@ Haste and Bind cannot be applied immediately.
 
 |Name|Icon|Description|
 |:----:|:----:|:----|
-|Strength||A positive modifier on all offensive rolls. You can buy 1 Strength for 2 points (capped at 6 points, 3 Strength).|
-|Feeble||A negative modifier on all offensive rolls. You can buy 1 Feeble for 2 points (capped at 6 points, 3 Feeble).|
-|Endurance||A positive modifier on all defensive rolls (including Counters). You can buy 1 Endurance for 2 points (capped at 6 points, 3 Endurance).|
-|Disarm||A negative modifier on all defensive rolls (including Counters). You can buy 1 Disarm for 2 points (capped at 6 points, 3 Disarm).|
-|Haste||A positive modifier on your speed roll at the start of the round. You can buy 10 Haste for 1 point (capped at 6 points, 60 Haste).|
-|Bind||A negative modifier on your speed roll at the start of the round. You can buy 10 Bind for 1 point (capped at 6 points, 60 Bind).|
-|Protection||Reduces incoming FINAL damage by 10% per stack, up to a max of 90%. You can buy 1 Protection for 2 points (capped at 6 points, 3 Protection).|
-|Fragile||Increases incoming FINAL damage by 10% per stack. You can buy 1 Fragile for 2 points (capped at 6 points, 3 Fragile).|
+|Strength|:strength:|A positive modifier on all offensive rolls. You can buy 1 Strength for 2 points (capped at 6 points, 3 Strength).|
+|Feeble|:feeble:|A negative modifier on all offensive rolls. You can buy 1 Feeble for 2 points (capped at 6 points, 3 Feeble).|
+|Endurance|:endurance:|A positive modifier on all defensive rolls (including Counters). You can buy 1 Endurance for 2 points (capped at 6 points, 3 Endurance).|
+|Disarm|:disarm:|A negative modifier on all defensive rolls (including Counters). You can buy 1 Disarm for 2 points (capped at 6 points, 3 Disarm).|
+|Haste|:haste:|A positive modifier on your speed roll at the start of the round. You can buy 10 Haste for 1 point (capped at 6 points, 60 Haste).|
+|Bind|:bind:|A negative modifier on your speed roll at the start of the round. You can buy 10 Bind for 1 point (capped at 6 points, 60 Bind).|
+|Protection|:protection:|Reduces incoming FINAL damage by 10% per stack, up to a max of 90%. You can buy 1 Protection for 2 points (capped at 6 points, 3 Protection).|
+|Fragile|:fragile:|Increases incoming FINAL damage by 10% per stack. You can buy 1 Fragile for 2 points (capped at 6 points, 3 Fragile).|
 |Paralysis||Reduces the max roll of dice by 3. 1 stack of Paralysis is expended for every die affected. (example: d8 > d5). You can buy 1 Paralysis for 1 point (capped at 3 points, 3 Paralysis).|
 
 # Skill Shop
@@ -181,14 +181,14 @@ Reusing d4 dice costs 3 points, d6 dice costs 4 points, d8 5 points, and d10 6 p
 
 ## Charge
 
-Charge may be spent by a skill at the cost of 1 point. This spent Charge can then be used to buy other effects, with every 2 Charge spent being equal to 1 point.
+:charge: Charge may be spent by a skill at the cost of 1 point. This spent Charge can then be used to buy other effects, with every 2 Charge spent being equal to 1 point.
 Spending is capped at 12 Charge.
 Additionally:
 - 3 Charge may be spent to gain +1 power on the skill.
 
 ## Bullets
 
-Bullets act similarly to Charge, but cannot be replenished until you rest (fully recovering and resetting EL and Sin Resources).
+:ammo: Bullets act similarly to Charge, but cannot be replenished until you rest (fully recovering and resetting EL and Sin Resources).
 Bullets can be spent at a 1 point cost to buy other effects. Every Bullet is worth 4 points.
 Additionally:
 - 1 Bullet may be spent to gain +2 power on the skill.
