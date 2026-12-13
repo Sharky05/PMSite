@@ -1,3 +1,30 @@
-# Work In Progress /  /  /  / Roster
+# NPC Roster
+Many factions dot the map of the City, all neatly categorized even when the reality is often more complex. But regardless, Hana's rigorous grading and category systems let us divide the factions (and their rosters) into the following faction groups:
 
-WIP
+## The Wings of the City
+The 26 singularity-powered megacorporations of the City:
+
+
+
+## Fixer Associations
+The 12 Associations that govern Fixer work:
+
+
+
+## Fixers & Offices
+The lone Fixers and smaller Fixer offices that litter the landscape:
+
+
+
+## Five Fingers
+The Five Fingers of the Backstreets:
+
+
+
+## Syndicates
+The criminal groups of the underworld:
+
+
+
+## Miscellaneous
+For monsters, abnormalities, etc.:
