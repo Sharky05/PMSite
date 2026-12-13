@@ -22,6 +22,8 @@ Speed Slots can target any character with an Unopposed Attack, or they may targe
 > In a Clash, both sides roll their dice and add all modifiers. Both Speed Slots (of the attacker and defender) are considered used. The loser of the clash will essentially lose their action, and their attack will not go through. The winner of the clash will re-roll their attack and hit the opponent.
 > Reserved Dice never activate if the original attack was a Clash, even on a loss.
 
+Note: Making an Unopposed Attack with a defensive skill will trigger [On Use] and such effects, but no effects that require a clash win or hit. Any dice on the skill are then added to your Reserve, which are then used when you are next targeted by an Unopposed Attack. These can be removed by an Offset if your opponent targets you with their own Unopposed defense skill.
+
 ### Types of Skills
 There are offensive skills and defensive skills.
 Offensive skills come in the following types:
