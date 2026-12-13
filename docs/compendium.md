@@ -2,7 +2,7 @@
 
 - Bind: A negative modifier on your speed roll at the start of the round.
 - Bleed: Each time you use an offensive skill, first take damage equal to Bleed, then halve Bleed on self (rounding down). This is ON USE, so you take damage and can die before the clash or attack even begins.
-- Burn: At the end of the round, take damage equal to Burn, then halve Burn on self (rounding down).
+- Burn: :Burn: At the end of the round, take damage equal to Burn, then halve Burn on self (rounding down).
 - Charge: Beneficial status. Does nothing on its own.
 - Disarm: A negative modifier on all defensive rolls (including Counters).
 - Endurance: A positive modifier on all defensive rolls (including Counters).
