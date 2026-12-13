@@ -5,29 +5,19 @@ const emojiList = {
 }
 
 function customEmojiPlugin(md) {
-  md.inline.ruler.before('text', 'emoji_shortcodes', (state, silent) => {
-    const start = state.pos
-    if (state.src.charCodeAt(start) !== 0x3a) return false
+  md.core.ruler.after('inline', 'emoji_shortcodes', (state) => {
+    for (const blockToken of state.tokens) {
+      if (blockToken.type !== 'inline' || !blockToken.children) continue
 
-    const end = state.src.indexOf(':', start + 1)
-    if (end === -1) return false
+      for (const token of blockToken.children) {
+        if (token.type !== 'text') continue
 
-    const key = state.src.slice(start +1, end)
-    const replacement = emojiList[Key]
-    if (!replacement) return false
-
-    if (!silent) {
-      if (replacement.trim().startsWith('<')) {
-        const token = state.push('html_inline', '', 0)
-        token.content = replacement
-      } else {
-        const token = state.push('text', '', 0)
-        token.content = replacement
+      token.content = token.content.replace(
+        /:([A-Za-z0-9_]+):/g,
+        (match, key) => emojiList[key] ?? match
+        )
       }
     }
-
-    state.pos = end + 1
-    return true
   })
 }
 
