@@ -9,14 +9,37 @@ function customEmojiPlugin(md) {
     for (const blockToken of state.tokens) {
       if (blockToken.type !== 'inline' || !blockToken.children) continue
 
-      for (const token of blockToken.children) {
-        if (token.type !== 'text') continue
+      const nextChildren = []
 
-      token.content = token.content.replace(
-        /:([A-Za-z0-9_]+):/g,
-        (match, key) => emojiList[key] ?? match
-        )
+      for (const token of blockToken.children) {
+        if (token.type !== 'text') || !token.content.includes(':') {
+          nextChildren.push(token)
+          continue
+        }
+
+        const parts = token.content.split(/(:[A-Za-z0-9_]+:)/g)
+        for (const part of parts) {
+          if (!part) continue
+
+          const match= /^:([A-Za-z0-9_]+):$/.exec(part)
+          const replacement = match ? emojiList[match[1]] : undefined
+
+          if (!replacement) {
+            const textTok = new state.Token('text', '', 0)
+            textTok.content = part
+            nextChildren.push(textTok)
+          } else if (replacement.trim().startsWith('<')) {
+            const htmlTok = new state.Token('html_inline', '', 0)
+            htmlTok.content = replacement
+            nextChildren.push(htmlTok)
+          } else {
+            const textTok = new state.Token('text', '', 0)
+            textTok.content = replacement
+            nextChildren.push(textTok)
+          }
+        }
       }
+      blockToken.children = nextChildren
     }
   })
 }
