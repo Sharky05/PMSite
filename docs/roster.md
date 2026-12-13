@@ -26,6 +26,8 @@ The Five Fingers of the Backstreets:
 ## Syndicates
 The criminal groups of the underworld:
 
+### Unaffiliated Groups
+- [Backstreets Rat](/roster/syndicates/lone/backstreets-rat)
 
 
 ## Miscellaneous
