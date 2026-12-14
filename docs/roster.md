@@ -6,6 +6,7 @@ The 26 singularity-powered megacorporations of the City:
 
 ### WARP Corp.
 - [L2 Cleanup Agent](/roster/wings/warp-corp/l2-cleanup-agent)
+- [L1 Security Agent](/roster/wings/warp-corp/l1-security-agent)
 
 
 ## Fixer Associations
