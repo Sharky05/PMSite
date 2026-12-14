@@ -228,7 +228,7 @@ Additionally, you get access to one more E.G.O. skill at 4, 5, or 6 cost. Both E
 
 You can also choose to have a completely different skillset when manifested.
 
-## Distortion
+### Distortion
 
 After distorting, a person gains access to a free, high strength passive. All skills (except E.G.O. skills) cost 3 less Light to use.
 Additionally, you get access to two E.G.O. skills at 4, 5, or 6 cost. Both E.G.O. skills start with 50% more points than normal. You can make one skill a Mass Attack skill by forfeiting this point bonus.
