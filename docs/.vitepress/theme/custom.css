@@ -6,7 +6,7 @@
   object-fit: contain;
   margin: 0 0.1em;
 }
-
+/*
 .dark {
   --vp-c-bg: #12151c;
   --vp-c-bg-alt: #161618;
@@ -21,4 +21,245 @@
 
   --vp-c-warning-soft: var(--vp-c-bg-soft);
 }
+*/
 
+/* ==========================================================================
+   W CORP. (WARP CORP.) — VITEPRESS CORPORATE TRANSIT THEME
+   ========================================================================== */
+/* I am fully aware my ass did not make this css theme, I take no credit for it. */
+
+:root {
+  --wcorp-cyan: #2cd8ff;
+  --wcorp-cyan-bright: #7ee8ff;
+  --wcorp-cyan-dim: rgba(44, 216, 255, 0.14);
+  --wcorp-cyan-glow: rgba(44, 216, 255, 0.35);
+  --wcorp-navy-deep: #090d16;
+  --wcorp-navy-panel: #0e1524;
+  --wcorp-navy-elevated: #142036;
+  --wcorp-border: rgba(44, 216, 255, 0.22);
+  --wcorp-border-subtle: rgba(120, 175, 235, 0.14);
+}
+
+/* 1. Core Dark Palette Overrides */
+.dark {
+  --vp-c-bg: var(--wcorp-navy-deep);
+  --vp-c-bg-alt: #070a12;
+  --vp-c-bg-elv: var(--wcorp-navy-elevated);
+  --vp-c-bg-soft: var(--wcorp-navy-panel);
+
+  --vp-c-border: var(--wcorp-border);
+  --vp-c-divider: var(--wcorp-border-subtle);
+  --vp-c-gutter: rgba(44, 216, 255, 0.1);
+
+  --vp-c-text-1: #e6f1ff;
+  --vp-c-text-2: #8fb2d9;
+  --vp-c-text-3: #577396;
+
+  --vp-c-brand-1: var(--wcorp-cyan);
+  --vp-c-brand-2: #19b5e0;
+  --vp-c-brand-3: #0e8eb8;
+  --vp-c-brand-soft: var(--wcorp-cyan-dim);
+
+  --vp-c-tip-1: var(--wcorp-cyan);
+  --vp-c-tip-soft: rgba(44, 216, 255, 0.1);
+  --vp-c-warning-1: #ffb84d;
+  --vp-c-warning-soft: rgba(255, 184, 77, 0.1);
+  --vp-c-danger-1: #ff5c77;
+  --vp-c-danger-soft: rgba(255, 92, 119, 0.1);
+
+  /* Hero Gradient & Title */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #ffffff 15%, var(--wcorp-cyan) 65%, #3b82f6 100%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(44, 216, 255, 0.28) 0%, transparent 70%);
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+/* 2. Subtle Corporate Grid Backdrop */
+.VPContent {
+  background-image:
+    linear-gradient(to right, rgba(44, 216, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(44, 216, 255, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* 3. Top Navbar — Glass & Telemetry Border */
+.VPNavBar {
+  background-color: rgba(9, 13, 22, 0.82) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--wcorp-border) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+.VPNavBarTitle .title {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #ffffff;
+  transition: text-shadow 0.25s ease, color 0.25s ease;
+}
+
+.VPNavBarTitle .title:hover {
+  color: var(--wcorp-cyan-bright);
+  text-shadow: 0 0 12px var(--wcorp-cyan-glow);
+}
+
+/* 4. Neat Navbar Link Hover Effect (Expanding Cyan Energy Underline + Wash) */
+.VPNavBarMenuLink {
+  position: relative;
+  padding: 0 14px !important;
+  margin: 0 2px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: color 0.22s ease, background-color 0.22s ease, text-shadow 0.22s ease;
+}
+
+/* Bottom scanning beam */
+.VPNavBarMenuLink::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--wcorp-cyan-bright), transparent);
+  box-shadow: 0 0 10px var(--wcorp-cyan);
+  transform: translateX(-50%);
+  transition: width 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle top-right corner bracket accent on hover */
+.VPNavBarMenuLink::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 5px;
+  height: 5px;
+  border-top: 1.5px solid var(--wcorp-cyan);
+  border-right: 1.5px solid var(--wcorp-cyan);
+  opacity: 0;
+  transform: translate(-3px, 3px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  color: var(--wcorp-cyan-bright) !important;
+  background-color: rgba(44, 216, 255, 0.08);
+  text-shadow: 0 0 10px rgba(44, 216, 255, 0.45);
+}
+
+.VPNavBarMenuLink:hover::after,
+.VPNavBarMenuLink.active::after {
+  width: 100%;
+}
+
+.VPNavBarMenuLink:hover::before,
+.VPNavBarMenuLink.active::before {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* 5. Sidebar & Active Section Indicator */
+.VPSidebar {
+  background-color: #070b14 !important;
+  border-right: 1px solid var(--wcorp-border) !important;
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--wcorp-cyan-bright) !important;
+  text-shadow: 0 0 8px rgba(44, 216, 255, 0.35);
+}
+
+.VPSidebarItem.level-1.is-active > .item {
+  border-left: 2px solid var(--wcorp-cyan);
+  padding-left: 10px;
+  background: linear-gradient(90deg, rgba(44, 216, 255, 0.1), transparent);
+}
+
+/* 6. Homepage Feature Cards & Buttons — Sharp Corporate Panels */
+.VPFeature {
+  background-color: var(--wcorp-navy-panel) !important;
+  border: 1px solid var(--wcorp-border) !important;
+  border-radius: 6px !important;
+  position: relative;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.VPFeature:hover {
+  transform: translateY(-3px);
+  border-color: var(--wcorp-cyan) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5), 0 0 16px rgba(44, 216, 255, 0.16);
+}
+
+.VPButton.brand {
+  border-radius: 4px !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 0 16px rgba(44, 216, 255, 0.28);
+  transition: box-shadow 0.22s ease, transform 0.18s ease;
+}
+
+.VPButton.brand:hover {
+  box-shadow: 0 0 24px rgba(44, 216, 255, 0.55);
+  transform: translateY(-1px);
+}
+
+.VPButton.alt {
+  border-radius: 4px !important;
+  border-color: var(--wcorp-border) !important;
+  background-color: rgba(14, 21, 36, 0.85) !important;
+}
+
+.VPButton.alt:hover {
+  border-color: var(--wcorp-cyan) !important;
+  color: var(--wcorp-cyan-bright) !important;
+}
+
+/* 7. Doc Headings, Tables & Callout Containers */
+.vp-doc h1 {
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid var(--wcorp-border);
+  padding-bottom: 0.45em;
+}
+
+.vp-doc h2 {
+  border-top: 1px solid var(--wcorp-border-subtle);
+  color: #ffffff;
+}
+
+.vp-doc table {
+  border-collapse: collapse;
+  border: 1px solid var(--wcorp-border);
+}
+
+.vp-doc th {
+  background-color: rgba(44, 216, 255, 0.1) !important;
+  color: var(--wcorp-cyan-bright);
+  text-transform: uppercase;
+  font-size: 0.82em;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--wcorp-border) !important;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: rgba(14, 21, 36, 0.65);
+}
+
+.custom-block {
+  border-radius: 4px !important;
+  border-left-width: 3px !important;
+}
+
+/* 8. Inline Status Icons (:burn:, etc.) */
+.vp-doc img.custom-emoji {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -0.2em;
+  object-fit: contain;
+  margin: 0 0.1em;
+}
