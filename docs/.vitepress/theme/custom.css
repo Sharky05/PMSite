@@ -30,7 +30,7 @@
 }
 
 .VPNavBar {
-  background-color: #06070a;
+  background-color: #06070a !important;
   border-bottom: 1px solid var(--vp-c-brand-1);
   box-shadow: 0px 5px 20px rgb(0 0 0 / 20%);
 }
@@ -39,9 +39,13 @@
   background-color: #06070a !important;
 }
 
+.VPNavBarMenuLink {
+  position: relative;
+}
+
 .VPNavBarMenuLink::before {
   content: "";
-  position: relative;
+  position: absolute;
   inset: 6px;
   border-left: 1px solid var(--vp-c-brand-1);
   border-right: 1px solid var(--vp-c-brand-1);
