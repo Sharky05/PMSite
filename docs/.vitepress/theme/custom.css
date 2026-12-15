@@ -7,6 +7,10 @@
   margin: 0 0.1em;
 }
 
+:root {
+  --vp-nav-home-bg-color: var(--vp-nav-bg-color);
+}
+
 .VPContent {
   background-size: 40px 40px;
   background-image:
@@ -16,6 +20,7 @@
 
 .VPNavBar {
   background-color: #06070a;
+  
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--vp-c-brand-1);
 }
