@@ -41,7 +41,7 @@
 
 .VPNavBarMenuLink::before {
   content: "";
-  position: absolute;
+  position: relative;
   inset: 6px;
   border-left: 1px solid var(--vp-c-brand-1);
   border-right: 1px solid var(--vp-c-brand-1);
