@@ -14,6 +14,11 @@ body {
     linear-gradient(to bottom, #1b202c 1px, transparent 1px);
 }
 
+:root {
+  --vp-nav-bg-color: color-mix(in srgb, var(--vp-c-bg) 65%, transparent);
+  --vp-nav-backdrop-filter: saturate(180%) blur(8px);
+}
+
 .dark {
   --vp-c-bg: #12151c;
   --vp-c-bg-alt: #161618;
