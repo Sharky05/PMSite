@@ -7,16 +7,17 @@
   margin: 0 0.1em;
 }
 
-body {
-  background-size: 80px 80px;
+.VPContent {
+  background-size: 40px 40px;
   background-image:
-    linear-gradient(to right, #1b202c 1px, transparent 1px),
-    linear-gradient(to bottom, #1b202c 1px, transparent 1px);
+    linear-gradient(to right, var(--vp-c-bg-soft) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--vp-c-bg-soft) 1px, transparent 1px);
 }
 
-:root {
-  --vp-nav-bg-color: color-mix(in srgb, var(--vp-c-bg) 65%, transparent);
-  --vp-nav-backdrop-filter: saturate(180%) blur(8px);
+.VPNavBar {
+  background-color: #06070a;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--vp-c-brand-1);
 }
 
 .dark {
