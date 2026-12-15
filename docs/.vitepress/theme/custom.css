@@ -47,8 +47,8 @@
   content: "";
   position: absolute;
   inset: 6px;
-  border-left: 1px solid var(--vp-c-brand-1);
-  border-right: 1px solid var(--vp-c-brand-1);
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 5px !important;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease;
