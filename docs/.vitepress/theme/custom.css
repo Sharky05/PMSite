@@ -19,14 +19,6 @@ body {
   --vp-nav-backdrop-filter: saturate(180%) blur(8px);
 }
 
-.VPNarBarMenu .link {
-  height: 34px;
-  margin-left: 8px;
-  padding: 0 12px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 6px;
-}
-
 .dark {
   --vp-c-bg: #12151c;
   --vp-c-bg-alt: #161618;
