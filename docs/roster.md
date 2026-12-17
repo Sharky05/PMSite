@@ -22,6 +22,8 @@ The lone Fixers and smaller Fixer offices that litter the landscape:
 ## Five Fingers
 The Five Fingers of the Backstreets:
 
+### The Index
+- [Proselyte](/roster/fingers/index/proselyte)
 
 
 ## Syndicates
