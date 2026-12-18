@@ -37,7 +37,7 @@
 - (-8) T4: 2d8+3
 - (-2) [On Hit] Apply 2 :tremor: Tremor.
 
-# Execute :slash: :light: 0
+# Execute :slash: :light: 2
 - :tremor: 16
 - (-8) T4: 2d8+3
 - (-2) [On Hit] If the last d8 hit 7~8, roll 2d6 as extra damage.
