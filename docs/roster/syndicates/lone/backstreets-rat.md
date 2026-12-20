@@ -25,15 +25,15 @@
 
 .
 
-# Bite Off :blunt: :light: 1
-- :tremor: 12
+# Bite Off :blunt: :light: [1]
+- :tremor: Stagger: 12
 - (-6) T3: 2d8+1
 
-# Backstreets Dash :pierce: :light: 1
-- :tremor: 8
+# Backstreets Dash :pierce: :light: [1]
+- :tremor: Stagger: 8
 - (-4) T2: d12+1
 - (-2) [On Hit] Apply 4 :bleed: Bleed.
 
-# Skitter Away :evade: :light: 1
-- :tremor: 12
+# Skitter Away :evade: :light: [1]
+- :tremor: Stagger: 12
 - (-6) T3: d12+3
