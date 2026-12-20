@@ -9,7 +9,7 @@ The 26 singularity-powered megacorporations of the City:
 - [L1 Security Agent](/roster/wings/warp-corp/l1-security-agent)
 
 ### J Corp.
-- [L2 Collections Agent](/roster/wings/j-corp/l2-collections/agent)
+- [L2 Collections Agent](/roster/wings/j-corp/l2-collections-agent)
 
 ## Fixer Associations
 The 12 Associations that govern Fixer work:
