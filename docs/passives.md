@@ -103,3 +103,6 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 - (EX Grade 3) Portable Barrier Battery: 0-Light cost skills that gain :charge: Charge or :light: Light gain +2 power. These skills gain +2 :charge: Charge and regenerate 2 Shield.
 - (EX Grade 4) Overcharged Battery: Skills that generate or use :charge: Charge gain +2 power, gain 3 :charge: Charge upon a clash win, and lose 6 :charge: Charge on clash lose.
 - (EX Grade 4) Perpetual Generator Servos: Skills that generate or use :charge: Charge gain +1 dice maximum (+2 on single die skills) and deal 25% more damage. When an ally with :charge: Charge skills dies for the first time, all :charge: Charge on them is consumed and they heal Health equal to consumed :charge: Charge. Then they permanently gain 3 :protection: Protection.
+
+### J Corp.
+- (EX) Wishpower: This unit is allotted an amount of Wishpower, which can be used after any roll to increase the roll on their dice. It cannot push dice above their maximum, but can be used to win or tie a clash that would otherwise be lost.
