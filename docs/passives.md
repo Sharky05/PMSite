@@ -94,8 +94,8 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 ## Trinkets
 
 ### WARP Corp.
-- (EX Grade 1) UPS System: At the end of the round or start of combat, if at less than 3 :charge: Charge, gain 3 :charge: Charge. If at 3 or more :charge: Charge at the end of the round, gain +1 damage on all attacks.
-- (EX Grade 1) Wrist Guards: If at 5 or more :charge: Charge, deal +1 damage on all attacks.
+- (EX Grade 1) UPS System: At the end of the round or start of combat, if at less than 3 :charge: Charge, gain 3 :charge: Charge. If at 3 or more :charge: Charge at the end of the round, gain +2 damage on all attacks.
+- (EX Grade 1) Wrist Guards: If at 5 or more :charge: Charge, deal +2 damage on all attacks.
 - (EX Grade 2) Employee Card: Using a skill that generates or uses :charge: Charge gives 3 :charge: Charge to all allies.
 - (EX Grade 2) Patrolling Flashlight: At the start of the round, this unit gains 1 Shield per :charge: Charge on self.
 - (EX Grade 2) W Corp. Standard Issue Cap: Upon this unit's first stagger, they gain 14 Shield and this passive is deactivated until the end of combat.
