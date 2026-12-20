@@ -90,3 +90,16 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 - (-6) Unrelenting: When HP drops to 0 during a round, don't take damage for the rest of the round. At the start of the next round, recover 25 HP. Can only be used once per rest.
 - (-2) Dimensional Sections [WARP Corp.]: When rolling max on all dice, deal bonus damage equal to the face number on all dice combined.
 - (-2) Refraction [WARP Corp.]: When rolling max on all dice, deal bonus Stagger Damage equal to HALF of the face number on all dice combined.
+
+## Trinkets
+
+### WARP Corp.
+- (EX Grade 1) UPS System: At the end of the round or start of combat, if at less than 3 :charge: Charge, gain 3 :charge: Charge. If at 3 or more :charge: Charge at the end of the round, gain +1 damage on all attacks.
+- (EX Grade 1) Wrist Guards: If at 5 or more :charge: Charge, deal +1 damage on all attacks.
+- (EX Grade 2) Employee Card: Using a skill that generates or uses :charge: Charge gives 3 :charge: Charge to all allies.
+- (EX Grade 2) Patrolling Flashlight: At the start of the round, this unit gains 1 Shield per :charge: Charge on self.
+- (EX Grade 2) W Corp. Standard Issue Cap: Upon this unit's first stagger, they gain 14 Shield and this passive is deactivated until the end of combat.
+- (EX Grade 3) E-Type Dimensional Dagger: 0-Light cost skills that gain :charge: Charge or :light: Light gain +1 power.
+- (EX Grade 3) Portable Barrier Battery: 0-Light cost skills that gain :charge: Charge or :light: Light gain +2 power. These skills gain +2 :charge: Charge and regenerate 2 Shield.
+- (EX Grade 4) Overcharged Battery: Skills that generate or use :charge: Charge gain +2 power, gain 3 :charge: Charge upon a clash win, and lose 6 :charge: Charge on clash lose.
+- (EX Grade 4) Perpetual Generator Servos: Skills that generate or use :charge: Charge gain +1 dice maximum (+2 on single die skills) and deal 25% more damage. When an ally with :charge: Charge skills dies for the first time, all :charge: Charge on them is consumed and they heal Health equal to consumed :charge: Charge. Then they permanently gain 3 :protection: Protection.
