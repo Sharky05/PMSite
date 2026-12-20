@@ -27,31 +27,31 @@
 
 .
 
-# (2 UP) Will of the Prescript :evade: :light: [3]
+# (2 UP) Will of the Prescript :evade: Evade :light: [3]
 - :tremor: Stagger: 22
 - (-11) T5.5: 2d10+2
 - (-6) [On Use] Gain 2 :strength: Strength next round.
 
-# To Where the Prescript Points :pierce: :light: [2]
+# To Where the Prescript Points :pierce: Pierce :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 2d8+3
 - (-2) [On Hit] Apply 2 :tremor: Tremor.
 
-# Execute :slash: :light: [2]
+# Execute :slash: Slash :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 2d8+3
 - (-2) [On Hit] If the last d8 hit 7~8, roll 2d6 as extra damage.
 
-# Undertake Prescript :blunt: :light: [2]
+# Undertake Prescript :blunt: Blunt :light: [2]
 - :tremor: Stagger: 20
 - (-10) T5: 3d6+2
 
-# (2 UP) Sense Quarry :guard: :light: [1]
+# (2 UP) Sense Quarry :guard: Guard :light: [1]
 - :tremor: Stagger: 12
 - (-6) T3: 2d8+1
 - (-2 EX) [On Use] If at 3 or more Light before this skill is used, gain +2 power.
 
-# (6 UP) Faith :pierce: :light: [1]
+# (6 UP) Faith :pierce: Pierce :light: [1]
 - :tremor: Stagger: 6
 - (-3) T1.5: 2d6-1
 - (-9) [On Use] Gain 2 Light.
