@@ -25,23 +25,23 @@
 
 .
 
-# Stunlance Phalanx :blunt: :light: 2
-- :tremor: 14
+# Stunlance Phalanx :blunt: :light: [2]
+- :tremor: Stagger: 14
 - (-7) T3.5: 2d8+2
 - (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
 - (-1) [On Hit] Spend 2/4/6 :charge: Charge to apply 1/2/3 :tremor: Tremor.
 
-# Shock Field :guard: :light: 2
-- :tremor: 16
+# Shock Field :guard: :light: [2]
+- :tremor: Stagger: 16
 - (-8) T4: 3d6
 - (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
 
-# Pacification Protocol :blunt: :light: 1
-- :tremor: 8
+# Pacification Protocol :blunt: :light: [1]
+- :tremor: Stagger: 8
 - (-4) T2: 2d6
 - (-2) [On Hit] Apply 2 Paralysis.
 
-# (1 UP) Charging Stunlance :guard: :light: 0
-- :tremor: 0
+# (1 UP) Charging Stunlance :guard: :light: [0]
+- :tremor: Stagger: 0
 - T0: d8
 - (-3) [On Use] Gain 6 :charge: Charge.
