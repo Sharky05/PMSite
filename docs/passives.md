@@ -88,8 +88,8 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 
 - (-2) Last Breath: When HP drops to 0 during a round, don’t die, and keep going. Die at the end of the round.
 - (-6) Unrelenting: When HP drops to 0 during a round, don't take damage for the rest of the round. At the start of the next round, recover 25 HP. Can only be used once per rest.
-- (-2) Dimensional Sections [WARP Corp.]: When rolling max on all dice, deal bonus damage equal to the face number on all dice combined.
-- (-2) Refraction [WARP Corp.]: When rolling max on all dice, deal bonus Stagger Damage equal to HALF of the face number on all dice combined.
+- (-2) Dimensional Sections [WARP Corp.]: When rolling max or max-1 on all dice, deal bonus damage equal to the face number on all dice combined.
+- (-2) Refraction [WARP Corp.]: When rolling max or max-1 on all dice, deal bonus Stagger Damage equal to HALF of the face number on all dice combined.
 
 ## Trinkets
 
