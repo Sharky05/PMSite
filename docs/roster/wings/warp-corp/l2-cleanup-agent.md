@@ -26,33 +26,33 @@
 
 .
 
-# (2 UP) Ripple :blunt: :light: 3
-- :tremor: 24
+# (2 UP) Ripple :blunt: :light: [3]
+- :tremor: Stagger: 24
 - (-12) T6: d20+4
 - (-1) [On Use] Spend 3~12 :charge: Charge to gain +1~4 Power.
 - (-4) [On Hit] Apply 40 :bind: Bind next round.
 
-# Overcharge :pierce: :light: 3
-- :tremor: 24
+# Overcharge :pierce: :light: [3]
+- :tremor: Stagger: 24
 - (-12) T6: 3d8+1
 - (+6) [On Use] Gain 40 :bind: Bind next round.
 - (-1) [On Use] Spend 3~12 :charge: Charge to gain +1~4 Power.
 - (-4) [On Hit] Apply 8 :rupture: Rupture.
 - (-4) Reserve a d6 Guard die.
 
-# Dimensional Rift :slash: :light: 2
-- :tremor: 14
+# Dimensional Rift :slash: :light: [2]
+- :tremor: Stagger: 14
 - (-7) T3.5: 2d8+2
 - (-3) [On Use] Gain 6 :charge: Charge.
 
-# (1 UP) Rewind :evade: :light: 1
-- :tremor: 6
+# (1 UP) Rewind :evade: :light: [1]
+- :tremor: Stagger: 6
 - (-3) T1.5: d10+1
 - (-2) [On Use] Gain 3 :charge: Charge.
 - (-2) [On Evade] Heal 4 HP.
 
-# (5 UP) Energy Cycle :pierce: :light: 0
-- :tremor: 2
+# (5 UP) Energy Cycle :pierce: :light: [0]
+- :tremor: Stagger: 2
 - (-1) T0.5: d8+1
 - (-2) [On Use] Gain 3 :charge: Charge.
 - (-4) [On Hit] Gain 1 :light: Light.
