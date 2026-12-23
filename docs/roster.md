@@ -5,6 +5,7 @@ Many factions dot the map of the City, all neatly categorized even when the real
 The 26 singularity-powered megacorporations of the City:
 
 ### WARP Corp.
+- [L3 Cleanup Agent](/roster/wings/warp-corp/l3-cleanup-agent)
 - [L2 Cleanup Agent](/roster/wings/warp-corp/l2-cleanup-agent)
 - [L1 Security Agent](/roster/wings/warp-corp/l1-security-agent)
 
