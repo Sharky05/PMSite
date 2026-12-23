@@ -83,6 +83,9 @@ Coins are gained in the following ways:
 Coins do not roll over from one level to another. If you’re at EL0 and you gain 6 coins because two of your allies are immediately killed, you do **not** shoot up to EL2 on the start of your next turn.
 Instead, you just jump to EL1 and the 3 leftover coins are discarded.
 
+## Outnumbered
+When outnumbered by enemies that aren't far below your level (at most 10 levels below you), your coin threshold decreases by 1 for every extra enemy. For example, in a 1v2, the lone fighter has to only reach 2 emotion coins instead of 3 to get to EL1.
+
 # Light
 
 :light: Light is your core stamina resource in the game. You need Light to use most of your abilities. You can have skills that cost 0 Light if you run out, and you can have skills that give you back more Light, but these tend to be weak in terms of dealing damage or winning clashes.
