@@ -95,7 +95,7 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 
 ### WARP Corp.
 - (Class I - Standard Issue) W Corp. Standard Issue Bracers: At the start of the round, if at 5+ :charge: Charge, gain 2 Shield.
-- (Class I - Standard Issue) W Corp. Standard Issue Cap: Upon this unit's first stagger, they gain 14 Shield and this passive is deactivated until the end of combat.
+- (Class I - Standard Issue) W Corp. Standard Issue Cap: Upon this unit's first stagger, they gain 14 Shield immediately and again on their staggered round, then this passive is deactivated until the end of combat.
 - (Class I - Standard Issue) E-Type Dimensional Dagger: 0-Light cost skills that gain :charge: Charge or :light: Light gain +1 power. 
 - (Class II - Mission Augmentation) UPS System: At the start of a round, if at less than 3 :charge: Charge, gain 3 :charge: Charge.
 - (Class II - Mission Augmentation) Rapid Discharge Battery Pouch: This passive can be deactivated in return for immediately gaining 6 :charge: Charge.
