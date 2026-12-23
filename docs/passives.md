@@ -96,11 +96,12 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 ### WARP Corp.
 - (Class I - Standard Issue) W Corp. Standard Issue Bracers: At the start of the round, if at 5+ :charge: Charge, gain 2 Shield.
 - (Class I - Standard Issue) W Corp. Standard Issue Cap: Upon this unit's first stagger, they gain 14 Shield immediately and again on their staggered round, then this passive is deactivated until the end of combat.
-- (Class I - Standard Issue) E-Type Dimensional Dagger: 0-Light cost skills that gain :charge: Charge or :light: Light gain +1 power. 
+- (Class I - Standard Issue) E-Type Dimensional Dagger: 0-Light cost skills that gain :charge: Charge or :light: Light gain +1 power.
+- (Class I - Standard Issue) Class 1 Charged Weaponry: Attack skills will inflict 1 :rupture: Rupture per :charge: Charge spent on hit.
 - (Class II - Mission Augmentation) UPS System: At the start of a round, if at less than 3 :charge: Charge, gain 3 :charge: Charge.
 - (Class II - Mission Augmentation) Rapid Discharge Battery Pouch: This passive can be deactivated in return for immediately gaining 6 :charge: Charge.
 - (Class II - Mission Augmentation) Barrier Battery Pouch: Skills that generate or use :charge: Charge give Shield on use equal to generated/used :charge: Charge.
-- (Class III - Special Issue) Class 2 Enhanced Function Weaponry: Allows a user to designate one appropriate skill as being able to rip space. This skill will inflict 2 :rupture: Rupture per :charge: Charge spent on hit.
+- (Class III - Special Issue) Class 2 Enhanced Function Weaponry: Allows a user to designate one appropriate skill as being able to rip space. This skill will inflict 2 :rupture: Rupture per :charge: Charge spent on hit (Does not stack with Class 1 Charged Weaponry).
 - (Class III - Special Issue) W Corp. Special Issue Sabatons: When at 6+ :charge: Charge, all skills gain +2 power. All :evade: Evade skills gain +2 power as well.
 - (Class III - Special Issue) Overcharged Battery: Skills that generate or use :charge: Charge gain +2 power, gain 3 :charge: Charge upon a clash win, and lose 6 :charge: Charge on clash lose.
 - (Class III - Special Issue) Congestion Cleaning Armor: At the start of the round, gain 1 Shield per :charge: Charge on self (max 10). All skills that use :charge: Charge gain +3% damage per :charge: Charge used (max +30%).
