@@ -22,7 +22,7 @@
 
 # Passives
 - (EX) WARP Corp. Uniform II: Lower two resistances by 0.25, or one resistance by 0.5.
-- (-2) Dimensional Sections [WARP Corp.]: When rolling max on all dice, deal bonus damage equal to the face number on all dice combined.
+- (-2) Dimensional Sections [WARP Corp.]: When rolling max or max-1 on all dice, deal bonus damage equal to the face number on all dice combined.
 
 .
 
