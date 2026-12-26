@@ -1,0 +1,3 @@
+v 3.0.0 - 12/12/2026 - Changed the way the site was structured, and worked on a new look for it.
+v 3.0.1 - 23/12/2026 - Added the 'Outnumbered' rule to increase EL gain.
+v 3.1.0 - 27/12/2026 - Tweaking many of the values for power gain and changing maximums to prevent certain minmaxing and lore power issues.
