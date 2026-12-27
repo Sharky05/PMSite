@@ -12,7 +12,6 @@ These are passives that can only be gained through story. Nuovo Fabric is especi
 
 ## Light
 
-- (-2) Skim Prescript [Index]: Start with 4/3 Light in combat.
 - (-4) Respiration: Restore 1 extra Light if your Light at the start of the round is 0.
 - (-2) Restfulness: Restore 1 extra Light at the end of the round if you didn't act this round.
 - (-4) Psych Up: Restore 1 extra Light at the end of the round and gain 1 Strength and Endurance if you didn't act this round.
@@ -41,12 +40,10 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 
 - (-1) Open Wound: Gain a +1 to all rolls against bleeding targets.
 - (-1) Repressed Power: Gain a -1 to all rolls when above 50% SP. Gain a +1 to all rolls when below 50% SP instead of -1.
-- (-2) Locked Potential [Index Proxy]: After reaching Emotion Level 2, enter a ‘Blade Unlocked’ state, gaining a +1 to all dice permanently.
 - (-2) Fervor: At Emotion Level 3, gain a +1 to all dice permanently.
 - (-1) Concentration: Gain +1 power to all skills on the first round.
 - (-2) Blind Fire: Gain +2 power to all skills on the first round.
 - (-3) Snipe: Gain +3 power to all skills on the first round.
-- (-3) Grace of the Prescript [Index]: At the start of the round, a random attack type (slash/pierce/blunt) is chosen. This skill gets a +2 to roll. If it is used, gain 1/4 Paper Slip once per round. Upon gaining 4 Paper Slips, restore 1 Light one time, this becomes deactivated and Blade Unlocked is upgraded with a +2.
 - (-4) Singular Strike: When using skills with only 1 die, they gain +2 power.
 
 ## Recovery
@@ -91,7 +88,20 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 - (-2) Dimensional Sections [WARP Corp.]: When rolling max or max-1 on all dice, deal bonus damage equal to the face number on all dice combined.
 - (-2) Refraction [WARP Corp.]: When rolling max or max-1 on all dice, deal bonus Stagger Damage equal to HALF of the face number on all dice combined.
 
+## Faction Specific
+
+### The Index
+
+- (-2) Skim Prescript [Index]: Start with 4/3 Light in combat.
+- (-2) Locked Potential [Index Proxy]: After reaching 6 on the Locks of Fate, enter a ‘Blade Unlocked’ state, gaining a +1 to all dice permanently. Additionally, add 1 to Locks of Fate every time using a unique skill type (slash/pierce/blunt/guard/evade/counter).
+- (-2) Grace of the Prescript [Index]: At the start of the round, a random attack type (slash/pierce/blunt) is chosen. This gets a +2 to roll. Additionally, add 1 to Locks of Fate when you end a round having used the chosen attack type.
+- (-2) Breaking Pressure [Index Proxy]: Gain a +1 when clashing against defensive skills.
+- (EX) Index Uniform: Can stack with other uniforms. After reaching 9 on the Locks of Fate, enter a 'Cloak Unlocked' state and reduce a random resistance by 0.25.
+
 ## Equipment
+
+### The Index
+- (Class I - Standard Issue) Locks of Fate: Gain a tracker that starts at 0 and goes up to 9. It can be increased in various ways by other abilities. Other passives and abilities rely on this tracker.
 
 ### WARP Corp.
 - (Class I - Standard Issue) W Corp. Standard Issue Bracers: At the start of the round, if at 5+ :charge: Charge, gain 2 Shield.
