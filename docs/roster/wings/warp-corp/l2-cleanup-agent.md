@@ -1,4 +1,5 @@
 # L2 Cleanup Agent
+(Version 3.1.0)
 - Level: 23
 - Health: 86/86
 - Stagger: 43/43
@@ -29,30 +30,30 @@
 # (2 UP) Ripple :blunt: Blunt :light: [3]
 - :tremor: Stagger: 24
 - (-12) T6: d20+4
-- (-1) [On Use] Spend 3~12 :charge: Charge to gain +1~4 Power.
+- (-1) Spend 3~12 :charge: Charge to gain +1~4 Power.
 - (-4) [On Hit] Apply 40 :bind: Bind next round.
 
 # Overcharge :pierce: Pierce :light: [3]
 - :tremor: Stagger: 24
 - (-12) T6: 3d8+1
+- (-1) Spend 3~12 :charge: Charge to gain +1~4 Power.
 - (+6) [On Use] Gain 40 :bind: Bind next round.
-- (-1) [On Use] Spend 3~12 :charge: Charge to gain +1~4 Power.
 - (-4) [On Hit] Apply 8 :rupture: Rupture.
-- (-4) Reserve a d6 Guard die.
+- (-4 EX) Reserve a d6 Guard die.
 
 # Dimensional Rift :slash: Slash :light: [2]
-- :tremor: Stagger: 14
-- (-7) T3.5: 2d8+2
-- (-3) [On Use] Gain 6 :charge: Charge.
+- :tremor: Stagger: 12
+- (-6) T3: 2d8+1
+- (-4) [On Use] Gain 6 :charge: Charge.
 
 # (1 UP) Rewind :evade: Evade :light: [1]
-- :tremor: Stagger: 6
-- (-3) T1.5: d10+1
-- (-2) [On Use] Gain 3 :charge: Charge.
+- :tremor: Stagger: 4
+- (-2) T1: d10
+- (-3) [On Use] Gain 3 :charge: Charge.
 - (-2) [On Evade] Heal 4 HP.
 
 # (5 UP) Energy Cycle :pierce: Pierce :light: [0]
-- :tremor: Stagger: 2
-- (-1) T0.5: d8+1
-- (-2) [On Use] Gain 3 :charge: Charge.
+- :tremor: Stagger: 0
+- (0) T0: d8
+- (-3) [On Use] Gain 3 :charge: Charge.
 - (-4) [On Hit] Gain 1 :light: Light.
