@@ -27,6 +27,7 @@ The Five Fingers of the Backstreets:
 
 ### The Index
 - [Proselyte](/roster/fingers/index/proselyte)
+- [Proxy Rank II](/roster/fingers/index/proxy-ii)
 
 
 ## Syndicates
