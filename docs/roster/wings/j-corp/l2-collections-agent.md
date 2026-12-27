@@ -1,4 +1,5 @@
 # L2 Collections Agent
+(Version 3.1.0)
 - Level: 25
 - Health: 90/90
 - Stagger: 45/45
@@ -31,8 +32,8 @@
 # SOUL LOCK PROTOCOL :blunt: Blunt :light: [3]
 - :tremor: Stagger: 20
 - (-10) T5: 2d12
-- (-2) Gain +3 power if target has Paralysis.
-- (-2) Gain +3 power if target has :feeble: Feeble.
+- (-2) Gain +2 power if target has Paralysis.
+- (-2) Gain +2 power if target has :feeble: Feeble.
 - (-1) [On Hit] Apply 1 Paralysis.
 
 # LOCK :blunt: Blunt :light: [2]
