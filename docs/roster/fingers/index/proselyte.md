@@ -1,4 +1,5 @@
 # Index Proselyte
+(Version 3.1.0)
 - Level: 45
 - Health: 130/130
 - Stagger: 65/65
