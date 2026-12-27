@@ -1,4 +1,5 @@
 # L3 Cleanup Agent
+(Version 3.1.0)
 - Level: 42
 - (+3) Health: 118/118
 - Stagger: 62/62
@@ -31,39 +32,39 @@
 # (1 UP) Rip Dimension :slash: Slash :light: [4]
 - :tremor: Stagger: 32
 - (-16) T8: 3d8+5
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
-- (-2) Gain +1 power for every 2 :rupture: Rupture on target (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
+- (-2) Gain +2 power if user has 2 :rupture: Rupture.
 - (-1) [On Hit] Spend 2~6 :charge: Charge to gain 1~3 :strength: Strength next round.
 
 # (2 UP) Voidspace Ripple :blunt: Blunt :light: [3]
 - :tremor: Stagger: 24
 - (-12) T6: 3d8+1
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-3) [On Hit] Spend 1~12 :charge: Charge to inflict 5~16 (1~12 + 4) :rupture: Rupture.
 
 # (2 UP) Rewind :evade: Evade :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 3d6
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-1) [On Evade] Spend 2~6 :charge: Charge to gain 1~3 :strength: Strength next round.
 - (-1) [On Evade] Spend 1~12 :charge: Charge to heal 1~12 HP.
 
 # Plasma Shield :guard: Guard :light: [2]
 - :tremor: Stagger: 8
 - (-4) T2: 2d6
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-4) [On Guard] Gain 12 :charge: Charge.
 
 # (2 UP) Dimensional Rift :slash: Slash :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 2d8+3
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-2) [On Hit] Gain 6 :charge: Charge.
 
 # (2 UP) Hollow Dimension :evade: Evade :light: [1]
 - :tremor: Stagger: 8
 - (-4) T2: d12+1
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-2) [On Evade] If the user has :charge: Charge, inflict 6 :rupture: Rupture.
 
 # (6 UP) Energy Cycle :slash: Slash :light: [0]
