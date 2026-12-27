@@ -33,7 +33,7 @@
 - :tremor: Stagger: 24
 - (-12) T6: 3d8+1
 - (-6) [On Use] Gain 12 :poise: Poise.
-- (-1 EX) [On Use] Restore 1 Light.
+- (-1 EX) [On Use] When at 6+ Locks of Fate, this skill restores 1 :light: Light.
 
 # Execute :slash: Slash :light: [2]
 - :tremor: Stagger: 16
