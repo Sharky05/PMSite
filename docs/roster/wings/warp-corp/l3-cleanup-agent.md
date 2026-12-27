@@ -33,7 +33,7 @@
 - :tremor: Stagger: 32
 - (-16) T8: 3d8+5
 - (-2) Gain +2 power if user has :charge: Charge.
-- (-2) Gain +2 power if user has 2 :rupture: Rupture.
+- (-2) Gain +2 power if target has 2 :rupture: Rupture.
 - (-1) [On Hit] Spend 2~6 :charge: Charge to gain 1~3 :strength: Strength next round.
 
 # (2 UP) Voidspace Ripple :blunt: Blunt :light: [3]
