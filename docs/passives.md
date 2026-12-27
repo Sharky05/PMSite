@@ -93,7 +93,7 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 ### The Index
 
 - (-2) Skim Prescript [Index]: Start with 4/3 Light in combat.
-- (-2) Locked Potential [Index Proxy]: After reaching 6 on the Locks of Fate, enter a ‘Blade Unlocked’ state, gaining a +1 to all dice permanently. Additionally, add 1 to Locks of Fate every time using a unique skill type (slash/pierce/blunt/guard/evade/counter).
+- (-2) Locked Potential [Index Proxy]: After reaching 6 on the Locks of Fate, enter a ‘Blade Unlocked’ state, gaining a +1 to all dice permanently. Additionally, add 1 to Locks of Fate every time using a unique skill type (slash/pierce/blunt/guard/evade/counter) for the first time.
 - (-2) Grace of the Prescript [Index]: At the start of the round, a random attack type (slash/pierce/blunt) is chosen. This gets a +2 to roll. Additionally, add 1 to Locks of Fate when you end a round having used the chosen attack type.
 - (-2) Breaking Pressure [Index Proxy]: Gain a +1 when clashing against defensive skills.
 - (EX) Index Uniform: Can stack with other uniforms. After reaching 9 on the Locks of Fate, enter a 'Cloak Unlocked' state and reduce a random resistance by 0.25.
