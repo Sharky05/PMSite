@@ -110,14 +110,10 @@ Status can be added onto a Skill for the price stated in the above tables. There
 ### Power Gain
 
 Power can be gained on many different conditions:
-- (-2) Gain +1 power for every POINT of STATUS on self / target (max +6).
-- (-2) Gain +1 power for every 10 speed above / below target (max +6).
+- (-1~6) Gain +1 power for every POINT of STATUS on self / target (max +1~6).
+- (-1~6) Gain +1 power for every 10 speed above / below target (max +1~6).
 
-The above can have more points invested to increase the power gain, but the cap always remains +6. For example, you can make it a '(-4) Gain +2 power for every point of status' instead.
-
-- (-2) Gain +3 power if user / target has STATUS.
-
-The above cannot be modified further.
+- (-1~3) Gain +1~3 power if user / target has STATUS.
 
 ### Conditionals
 
