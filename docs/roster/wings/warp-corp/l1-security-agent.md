@@ -1,4 +1,5 @@
 # L1 Security Agent
+(Version 3.1.0)
 - Level: 5
 - Health: 50/50
 - Stagger: 25/25
@@ -28,13 +29,13 @@
 # Stunlance Phalanx :blunt: Blunt :light: [2]
 - :tremor: Stagger: 14
 - (-7) T3.5: 2d8+2
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 - (-1) [On Hit] Spend 2/4/6 :charge: Charge to apply 1/2/3 :tremor: Tremor.
 
 # Shock Field :guard: Guard :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 3d6
-- (-2) Gain +1 power for every 2 :charge: Charge on self (max +6).
+- (-2) Gain +2 power if user has :charge: Charge.
 
 # Pacification Protocol :blunt: Blunt :light: [1]
 - :tremor: Stagger: 8
