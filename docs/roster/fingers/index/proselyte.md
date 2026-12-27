@@ -22,37 +22,46 @@
 .
 
 # Passives
-- (EX) Index Uniform I: Lower one resistance by 0.25.
+- (Class I - Standard Issue) Locks of Fate: Gain a tracker that starts at 0 and goes up to 9. It can be increased in various ways by other abilities. Other passives and abilities rely on this tracker.
+- (EX) Index Uniform I: Lower one resistance by 0.25. After reaching 9 on the Locks of Fate, enter a 'Cloak Unlocked' state and reduce a random resistance by 0.25.
 - (-2) Skim Prescript: Start with 4/3 Light in combat.
-- (-3) Grace of the Prescript: At the start of the round, a random attack type (slash/pierce/blunt) is chosen. This skill gets a +2 to roll. If it is used, gain 1/4 Paper Slip once per round. Upon gaining 4 Paper Slips, restore 1 Light one time and this becomes deactivated.
+- (-2) Grace of the Prescript [Index]: At the start of the round, a random attack type (slash/pierce/blunt) is chosen. This gets a +2 to roll. Additionally, add 1 to Locks of Fate when you end a round having used the chosen attack type.
 
 .
 
-# (2 UP) Will of the Prescript :evade: Evade :light: [3]
-- :tremor: Stagger: 22
-- (-11) T5.5: 2d10+2
-- (-6) [On Use] Gain 2 :strength: Strength next round.
-
-# To Where the Prescript Points :pierce: Pierce :light: [2]
-- :tremor: Stagger: 16
-- (-8) T4: 2d8+3
-- (-2) [On Hit] Apply 2 :tremor: Tremor.
+# (4 UP) Will of the Prescript :evade: Evade :light: [3]
+- :tremor: Stagger: 24
+- (-12) T6: 3d8+1
+- (-6) [On Use] Gain 12 :poise: Poise.
+- (-1 EX) [On Use] Restore 1 Light.
 
 # Execute :slash: Slash :light: [2]
 - :tremor: Stagger: 16
 - (-8) T4: 2d8+3
-- (-2) [On Hit] If the last d8 hit 7~8, roll 2d6 as extra damage.
+- (-2) [On Hit] Apply 10 :sinking: Sinking.
 
 # Undertake Prescript :blunt: Blunt :light: [2]
 - :tremor: Stagger: 20
 - (-10) T5: 3d6+2
 
+# To Where the Prescript Points :pierce: Pierce :light: [2]
+- :tremor: Stagger: 16
+- (-8) T4: 2d8+3
+- (-2) [On Hit] Apply 1 :fragile: Fragile next round.
+
 # (2 UP) Sense Quarry :guard: Guard :light: [1]
 - :tremor: Stagger: 12
 - (-6) T3: 2d8+1
-- (-2 EX) [On Use] If at 3 or more Light before this skill is used, gain +2 power.
+- (-2 EX) When at 3 or more :light: Light when this skill was chosen, this skill gains +2 power.
 
-# (6 UP) Faith :pierce: Pierce :light: [1]
-- :tremor: Stagger: 6
-- (-3) T1.5: 2d6-1
-- (-9) [On Use] Gain 2 Light.
+# (2 UP) Proselyte's Blade :blunt: Blunt :light: [1]
+- :tremor: Stagger: 8
+- (-4) T2: 2d6
+- (-2) [On Hit] Apply 10 :sinking: Sinking.
+- (-2 EX) When at 6+ Locks of Fate, this skill gains +2 power.
+
+# (3 UP) Faith :pierce: Pierce :light: [1]
+- :tremor: Stagger: 4
+- (-2) T1: d10
+- (-5) [On Use] Restore 1 Light.
+- (-2 EX) When at 6+ Locks of Fate, this skill costs 1 less Light to use.
