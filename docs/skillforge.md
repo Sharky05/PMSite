@@ -113,7 +113,7 @@ Power can be gained on many different conditions:
 - (-1~6) Gain +1 power for every POINT of STATUS on self / target (max +1~6).
 - (-1~6) Gain +1 power for every 10 speed above / below target (max +1~6).
 
-- (-1~3) Gain +1~3 power if user / target has STATUS.
+- (-1~2) Gain +1~2 power if user / target has STATUS.
 
 ### Conditionals
 
