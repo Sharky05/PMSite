@@ -93,7 +93,7 @@ function customEmojiPlugin(md) {
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "PM RPG Docs (ver 3.0.1)",
+  title: "PM RPG Docs (ver 3.1.0)",
   appearance: 'force-dark',
   markdown: {
     config(md) {
