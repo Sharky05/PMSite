@@ -20,7 +20,7 @@ These are passives that can only be gained through story. Nuovo Fabric is especi
 - (-2) Insurance Benefits [Life Insurance Office]: Restore 1 extra Light at the end of the round if you were targeted by a one-sided attack this round.
 
 ## Power Gain - Skill Type
-Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
+Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter, Ranged.
 
 - (-2) Double Axe [Axe Gang]: Gain a +2 to all Slash rolls. Gain a -1 to all Pierce rolls.
 - (-2) Swordsmanship: Gain a +1 to all Slash rolls.
@@ -36,6 +36,8 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 - (-3) Your Shield [Zwei]: Gain a +2 to all Guard rolls.
 - (-2) Fearless Counter: Gain a +2 to all Counter rolls.
 - (-3) Perfect Opening [Kurokumo Clan / Blade Lineage]: Gain a +4 to all Counter rolls.
+- (-3) Scoping In: Gain a +1 to all ranged rolls..
+- (-2) Zeroing: Every time you miss a ranged attack, gain a +1 to your Zeroing tracker. This tracker is added on all ranged attacks and is reset to 0 on a hit.
 
 ## Power Gain - Misc
 
