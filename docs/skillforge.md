@@ -186,9 +186,8 @@ Additionally:
 ### Bullets
 
 :ammo: Bullets act similarly to Charge, but cannot be replenished until you rest (fully recovering and resetting EL and Sin Resources).
-Bullets can be spent at a 1 point cost to buy other effects. Every Bullet is worth 4 points.
-Additionally:
-- 1 Bullet may be spent to gain +2 power on the skill.
+Bullets can be spent at a 1 point cost to buy other effects. Every Bullet is worth 2 points.
+Additionally, spending a bullet increases power by 2 on a skill.
 
 ### AoE On Allies
 
