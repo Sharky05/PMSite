@@ -12,6 +12,7 @@ These are passives that can only be gained through story. Nuovo Fabric is especi
 
 ## Light
 - (EX) Enlightened: Start with a base maximum of 4 Light instead of 3.
+- (-4) Raging Torrent: Restore 1 extra Light if you use 4 unique skills in one round.
 - (-4) Respiration: Restore 1 extra Light if your Light at the start of the round is 0.
 - (-2) Restfulness: Restore 1 extra Light at the end of the round if you didn't act this round.
 - (-4) Psych Up: Restore 1 extra Light at the end of the round and gain 1 Strength and Endurance if you didn't act this round.
