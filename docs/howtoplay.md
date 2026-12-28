@@ -99,7 +99,7 @@ You should ideally have a 0 cost skill that gives you 1 Light on use, and you sh
 # Light Refraction
 Light Refraction is an ability related to Light usage. By giving in to one’s emotions very briefly, one can gain immense power in return for Sanity.
 - For 10 SP, you may immediately restore 1 Light
-- For 2 SP, you may immediately heal 2 HP, 2 SP, or 1 SR
+- For 2 SP, you may immediately heal 2 HP or 1 SR
 - For 20 SP, you may permanently gain 1 Strength or Endurance
 
 Beware, Light Refraction can only be used before the first panic state of the battle.
