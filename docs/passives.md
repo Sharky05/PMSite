@@ -64,13 +64,11 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 
 - (-2) Easy Breathing: Gain 2 Poise upon winning a clash.
 - (-2) Cycle Energy [WARP Corp.]: Gain 3 Charge upon winning a clash.
-- (-1) RRR Suit [R Corp.]: Charge efficiency is +100% rather than +50%.
 
 ## Status Apply
 
 - (-3) Tremor Reallocation [Yurodiviye]: When an enemy is staggered by an attack, spread the overflowing stagger damage between all other enemies. If there are no other enemies, it’s saved and applied to them after they become unstaggered.
 - (-2) Digging Shank: When applying Bleed, apply 1 more stack.
-- (-2) Stigma Workshop Weaponry: When applying Burn, apply 1 more stack.
 - (-2) Razor Strike: On hit with a Slash attack, apply 1 Bleed.
 - (-1) Electric Shock [BoI]: When rolling max on all dice on hit or in a clash, apply 2 Paralysis to the target next round, up to twice per round.
 
@@ -101,8 +99,15 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter.
 
 ## Equipment
 
+### Workshop Gear
+- (EX) Stigma Workshop Weaponry: When applying Burn, apply 1 more stack.
+
+
 ### The Index
 - (Class I - Standard Issue) Locks of Fate: Gain a tracker that starts at 0 and goes up to 9. It can be increased in various ways by other abilities. Other passives and abilities rely on this tracker.
+
+### RRR Corp.
+- (Class I - Standard Issue) RRR Suit: Charge efficiency is +100% rather than +50%.
 
 ### WARP Corp.
 - (Class I - Standard Issue) W Corp. Standard Issue Bracers: At the start of the round, if at 5+ :charge: Charge, gain 2 Shield.
