@@ -26,8 +26,9 @@ The lone Fixers and smaller Fixer offices that litter the landscape:
 The Five Fingers of the Backstreets:
 
 ### The Index
-- [Proselyte](/roster/fingers/index/proselyte)
+- [Proxy Rank IV](/roster/fingers/index/proxy-iv)
 - [Proxy Rank II](/roster/fingers/index/proxy-ii)
+- [Proselyte](/roster/fingers/index/proselyte)
 
 
 ## Syndicates
