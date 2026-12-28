@@ -147,7 +147,7 @@ Like with Light, for 1 extra point, this can be changed to trigger [On Use] inst
 ### Ranged Attacks
 
 An attack may be made ‘Ranged’ in which case it cannot be used in normal Speed Slots and only on Ranged Speed Slots. These can be declared at the end of one round to appear on the next, replacing any chosen number of regular Speed Slots.
-The benefit is that their Speed is rolled with a +100, meaning they benefit from Speed conditionals or attacks that need to hit unopposed, but it costs 5 points to assign this to an attack.
+The benefit is that their Speed is rolled with a +100, meaning they benefit from Speed conditionals or attacks that need to hit unopposed, but it costs 3 points to assign this to an attack.
 They do not inherently cost Ammo.
 **Additionally, a character must be specialized in the use of Ranged Attacks. Standard characters cannot use Ranged Attacks. See Passives (Ranged / Ranged Only)**
 
