@@ -33,7 +33,7 @@
 
 .
 
-# Castigation :pierce: :Pierce: :light: [4]
+# Castigation :pierce: Pierce :light: [4]
 - :tremor: Stagger: 32
 - (-16) T8: 2d12+6
 - This skill can only be used at 6+ Locks of Fate.
