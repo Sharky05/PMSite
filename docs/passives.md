@@ -104,6 +104,8 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter, Ranged
 ### Workshop Gear
 - (EX) Stigma Workshop Weaponry: When applying Burn, apply 1 more stack.
 
+### The Thumb
+- (Class I - Standard Issue) Thumb Artisan Ammunition: At the start of combat, ammo may be converted into one of three types of ammo: Armor Piercing Ammo, Flame Ammo, and Frost Ammo. When fired, these add effects to their skills. AP Ammo increased power by +1. Flame Ammo applies 3 :burn: Burn on hit, and Frost Ammo applies 1 :paralysis: Paralysis on hit.
 
 ### The Index
 - (Class I - Standard Issue) Locks of Fate: Gain a tracker that starts at 0 and goes up to 9. It can be increased in various ways by other abilities. Other passives and abilities rely on this tracker.
