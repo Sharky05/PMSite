@@ -36,7 +36,7 @@ Sorted in the following way: Slash, Pierce, Blunt, Evade, Guard, Counter, Ranged
 - (-3) Your Shield [Zwei]: Gain a +2 to all Guard rolls.
 - (-2) Fearless Counter: Gain a +2 to all Counter rolls.
 - (-3) Perfect Opening [Kurokumo Clan / Blade Lineage]: Gain a +4 to all Counter rolls.
-- (-3) Scoping In: Gain a +1 to all ranged rolls..
+- (-3) Scoping In: Gain a +1 to all ranged rolls.
 - (-2) Zeroing: Every time you miss a ranged attack, gain a +1 to your Zeroing tracker. This tracker is added on all ranged attacks and is reset to 0 on a hit.
 
 ## Power Gain - Misc
