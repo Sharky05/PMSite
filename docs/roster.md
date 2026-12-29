@@ -25,6 +25,11 @@ The lone Fixers and smaller Fixer offices that litter the landscape:
 ## Five Fingers
 The Five Fingers of the Backstreets:
 
+### The Thumb
+- [Capo](/roster/fingers/thumb/capo)
+- [Soldato](/roster/fingers/thumb/soldato)
+- [Recluta](/roster/fingers/thumb/recluta)
+
 ### The Index
 - [Proxy Rank IV](/roster/fingers/index/proxy-iv)
 - [Proxy Rank II](/roster/fingers/index/proxy-ii)
