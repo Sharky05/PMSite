@@ -1,11 +1,11 @@
 # Thumb Soldato
 (Version 3.1.0)
-- Level: 52
-- Health: 144/144
-- Stagger: 72/72
-- Sanity: 144/144
-- Speed: +52
-- Base Tradeoff Points: 17
+- Level: 49
+- Health: 138/138
+- Stagger: 69/69
+- Sanity: 138/138
+- Speed: +49
+- Base Tradeoff Points: 16
 
 .
 
@@ -45,9 +45,9 @@
 - (-1) [Ammo Used] This skill gains +2 power and applies 2 :Tremor: Tremor on hit.
 - (-3) Gain +1 power for every 10 speed above target (max +3).
 
-# [RANGED] (1 UP) Suppressing Shot :Pierce: Pierce :Light: [1]
-- :Tremor: Stagger: 6
-- (-3) T1.5: d10+1
+# [RANGED] Suppressing Shot :Pierce: Pierce :Light: [1]
+- :Tremor: Stagger: 4
+- (-2) T1: d10
 - (-3) [Ranged] This attack can only be used in Ranged Slots.
 - (-1) [Ammo Used] This skill gains +2 power and applies 4 :Bleed: Bleed on hit.
 
