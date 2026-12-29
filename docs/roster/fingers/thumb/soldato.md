@@ -23,7 +23,7 @@
 
 # Passives
 - (Class I - Standard Issue) Thumb Artisan Ammunition: At the start of combat, ammo may be converted into one of three types of ammo: Armor Piercing Ammo, Flame Ammo, and Frost Ammo. When fired, these add effects to their skills. AP Ammo increased power by +1. Flame Ammo applies 3 :Burn: Burn on hit, and Frost Ammo applies 1 :Paralysis: Paralysis on hit.
-- (EX) Thumb Uniform I: Lower two resistances by 0.25, or one resistance by 0.5.
+- (EX) Thumb Uniform II: Lower two resistances by 0.25, or one resistance by 0.5.
 - (-1) Concentration: Gain +1 power to all skills on the first round.
 - (-3) Scoping In: Gain a +1 to all ranged rolls.
 - (-2) Ammo II: Start with 7 Ammo. Ammo only replenishes after resting.
