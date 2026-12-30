@@ -39,6 +39,9 @@ The Five Fingers of the Backstreets:
 ## Syndicates
 The criminal groups of the underworld:
 
+### Rusted Chains
+- [Rusted Chainlink](/roster/syndicates/rusted-chains/rusted-chainlink)
+
 ### Unaffiliated Groups
 - [Backstreets Rat](/roster/syndicates/lone/backstreets-rat)
 - [Backstreets Gangster](/roster/syndicates/lone/gangster)
