@@ -9,14 +9,14 @@
 
 .
 
-- :slash: Slash Resistance: Normal (1x)
-- :pierce: Pierce Resistance: Weak (1.25x)
-- :blunt: Blunt Resistance: Endured (0.75x)
+- :Slash: Slash Resistance: Normal (1x)
+- :Pierce: Pierce Resistance: Weak (1.25x)
+- :Blunt: Blunt Resistance: Endured (0.75x)
 
 .
 
 - Emotion Level: 0
-- :light: Light: 3/3
+- :Light: Light: 3/3
 - Speed Slots: 2
 
 .
