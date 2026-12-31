@@ -33,67 +33,67 @@
 
 .
 
-# Castigation :pierce: Pierce :light: [4] :Warning_1:
+# Castigation :Pierce: Pierce :Light: [4] :Warning_1:
 - :Tremor: Stagger: 32
 - (-16) T8: 2d12+6
 - This skill can only be used at 6+ Locks of Fate.
 - (-4 EX) All :Feeble: Feeble and :Disarm: Disarm on the enemy is counted twice during the clash.
 - (EX) [On Hit] Deal 12 damage and 6 stagger damage.
 
-# Decapitation [Ranged] :slash: Slash :light: [4]
+# Decapitation [Ranged] :Slash: Slash :Light: [4]
 - :Tremor: Stagger: 32
 - (-16) T8: 3d8+5
 - This skill can only be used at 6+ Locks of Fate.
 - (EX) This skill is ranged. The user can use it even without a passive that permits ranged attacks.
 - (-4 EX) [On Use] Apply 3 :Feeble: Feeble or :Disarm: Disarm immediately (depending on the clashing skill. Will apply nothing if unopposed).
 
-# (2 UP) Eliminate :slash: Slash :light: [3]
+# (2 UP) Eliminate :Slash: Slash :Light: [3]
 - :Tremor: Stagger: 24
 - (-12) T6: 2d12+2
 - (-5) [On Use] If the enemy is below 50% HP, apply 2 :Feeble: Feeble or :Disarm: Disarm immediately (depending on the clashing skill. Will apply nothing if unopposed).
 - (EX) When at 6+ Locks of Fate, if this skill kills an enemy, heal 30 HP, 30 SP, 15 Stagger, and give yourself and all allies 1 :Strength: Strength next round.
 
-# (2 UP) Somber Procuration :pierce: Pierce :light: [2]
+# (2 UP) Somber Procuration :Pierce: Pierce :Light: [2]
 - :Tremor: Stagger: 20
 - (-10) T5: 2d12
 - (-2 EX) When at 6+ Locks of Fate, this skill reserves a 2d4 Guard die on use. If triggered, this guard counts towards unlocking 'Locked Potential.'
 
-# (2 UP) Binding Chains :blunt: Blunt :light: [2]
+# (2 UP) Binding Chains :Blunt: Blunt :Light: [2]
 - :Tremor: Stagger: 16
 - (-8) T4: 2d8+3
 - (-4) [On Hit] Apply 2 :Feeble: Feeble next round.
 - (EX) When at 6+ Locks of Fate, this skill applies 1 :Feeble: Feeble immediately on use.
 
-# (4 UP) Multislash :slash: Slash :light: [1]
+# (4 UP) Multislash :Slash: Slash :Light: [1]
 - :Tremor: Stagger: 4
 - (-2) T1: 2d4+2
 - (-5) [On Use] Restore 1 :Light: Light.
 - (-3 EX) When at 6+ Locks of Fate, this skill restores 1 more :Light: Light on use and gains 1 :Strength: Strength next round.
 
-# (3 UP) Heavy Trace :blunt: Blunt :light: [0]
+# (3 UP) Heavy Trace :Blunt: Blunt :Light: [0]
 - :Tremor: Stagger: 10
 - (-5) T2.5: 2d6+1
 - (EX) This skill and the clashing skill do not benefit from power gain/loss.
 
-# (3 UP) Swift Trace :evade: Evade :light: [0]
+# (3 UP) Swift Trace :Evade: Evade :Light: [0]
 - :Tremor: Stagger: 10
 - (-5) T2.5: 2d6+1
 - (EX) This skill and the clashing skill do not benefit from power gain/loss.
 
-# (EX 5 UP) Unlock-III :slash: Slash :light: [0]
+# (EX 5 UP) Unlock-III :Slash: Slash :Light: [0]
 - :Tremor: Stagger: 10
 - T2.5: 2d6+1
 - This skill can only be used at 7~9 Locks of Fate.
 - [On First Use] Add 1 to Locks of Fate.
 - [On Use] Restore 1 :Light: Light.
 
-# (EX) Unlock-II :slash: Slash :light: [0]
+# (EX) Unlock-II :Slash: Slash :Light: [0]
 - :Tremor: Stagger: 8
 - T2: 2d6
 - This skill can only be used at 4~6 Locks of Fate.
 - [On First Use] Add 1 to Locks of Fate.
 
-# Unlock-I :slash: Slash :light: [0]
+# Unlock-I :Slash: Slash :Light: [0]
 - :Tremor: Stagger: 4
 - T1: d10
 - This skill can only be used at 0~3 Locks of Fate.
