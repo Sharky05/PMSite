@@ -39,6 +39,9 @@ The Five Fingers of the Backstreets:
 ## Syndicates
 The criminal groups of the underworld:
 
+### Blade Lineage
+- [Salsu](/roster/syndicates/blade-lineage/salsu)
+
 ### Rusted Chains
 - [Rusted Chainlink Leader](/roster/syndicates/rusted-chains/rusted-chainlink-leader)
 - [Rusted Chainlink](/roster/syndicates/rusted-chains/rusted-chainlink)
