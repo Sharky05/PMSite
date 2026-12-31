@@ -30,7 +30,7 @@
 
 # Perfected Inferno Technique :Pierce: Pierce :Light: [3]
 - :Tremor: Stagger: 18
-- (-9) T4.5: 3d6+!
+- (-9) T4.5: 3d6+1
 - (-2) Gain +2 power if target has :Burn: Burn.
 - (-4) [On Hit] Apply 12+1 :Burn: Burn.
 
