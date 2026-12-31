@@ -15,6 +15,8 @@ The 26 singularity-powered megacorporations of the City:
 ## Fixer Associations
 The 12 Associations that govern Fixer work:
 
+### Liu Association
+- [South Section 6 Fixer](/roster/associations/liu/south-section-6-fixer)
 
 
 ## Fixers & Offices
